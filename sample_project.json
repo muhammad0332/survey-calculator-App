@@ -1,0 +1,799 @@
+{
+ "name": "Sample - field sheet (H, I, J)",
+ "control": [
+  {
+   "name": "H",
+   "e": 0.0,
+   "n": 0.0,
+   "code": "Station"
+  },
+  {
+   "name": "I",
+   "e": 58.456,
+   "n": 10.557,
+   "code": "Station"
+  },
+  {
+   "name": "J",
+   "e": 5.698,
+   "n": -6.967,
+   "code": "Station"
+  },
+  {
+   "name": "M3",
+   "e": 60.49,
+   "n": -37.169,
+   "code": "Marker"
+  },
+  {
+   "name": "M4",
+   "e": 55.037,
+   "n": -38.209,
+   "code": "Marker"
+  },
+  {
+   "name": "M5",
+   "e": 55.368,
+   "n": -40.63,
+   "code": "Marker"
+  }
+ ],
+ "setups": [
+  {
+   "station": "H",
+   "mode": "north",
+   "correction": "",
+   "backsight": "",
+   "backsight_reading": ""
+  },
+  {
+   "station": "I",
+   "mode": "north",
+   "correction": "",
+   "backsight": "",
+   "backsight_reading": ""
+  },
+  {
+   "station": "J",
+   "mode": "correction",
+   "correction": "39°43′36.67″",
+   "backsight": "",
+   "backsight_reading": ""
+  }
+ ],
+ "observations": [
+  {
+   "station": "H",
+   "name": "R1",
+   "code": "Road",
+   "reading": "258°36′01.33″",
+   "distance": "20.713",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R26",
+   "code": "Road",
+   "reading": "240°06′18.33″",
+   "distance": "21.974",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C1",
+   "code": "Corner",
+   "reading": "220°39′13.33″",
+   "distance": "22.90077",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C2",
+   "code": "Corner",
+   "reading": "218°22′30.33″",
+   "distance": "21.87577",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C3",
+   "code": "Corner",
+   "reading": "201°55′13.33″",
+   "distance": "22.52177",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C4",
+   "code": "Corner",
+   "reading": "199°47′46.33″",
+   "distance": "19.2227",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C5",
+   "code": "Corner",
+   "reading": "188°17′14.33″",
+   "distance": "17.56066",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C6",
+   "code": "Corner",
+   "reading": "179°33′46.33″",
+   "distance": "19.16262",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C7",
+   "code": "Corner",
+   "reading": "164°44′34.33″",
+   "distance": "14.44455",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C8",
+   "code": "Corner",
+   "reading": "159°40′18.33″",
+   "distance": "14.61254",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "C9",
+   "code": "Corner",
+   "reading": "147°02′31.33″",
+   "distance": "21.88471",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R25",
+   "code": "Road",
+   "reading": "127°27′10.33″",
+   "distance": "10.528",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R24",
+   "code": "Road",
+   "reading": "123°20′38.33″",
+   "distance": "12.188",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R23",
+   "code": "Road",
+   "reading": "122°27′08.33″",
+   "distance": "13.355",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R22",
+   "code": "Road",
+   "reading": "123°16′35.33″",
+   "distance": "15.498",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R21",
+   "code": "Road",
+   "reading": "125°23′39.33″",
+   "distance": "18.304",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R20",
+   "code": "Road",
+   "reading": "131°43′12.33″",
+   "distance": "22.907",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R2",
+   "code": "Road",
+   "reading": "83°22′06.33″",
+   "distance": "6.896",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R3",
+   "code": "Road",
+   "reading": "79°10′45.33″",
+   "distance": "8.717",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R4",
+   "code": "Road",
+   "reading": "74°52′58.33″",
+   "distance": "9.532",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R5",
+   "code": "Road",
+   "reading": "65°15′24.33″",
+   "distance": "11.239",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R6",
+   "code": "Road",
+   "reading": "71°32′36.33″",
+   "distance": "21.08",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R7",
+   "code": "Road",
+   "reading": "78°12′01.33″",
+   "distance": "21.58",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R8",
+   "code": "Road",
+   "reading": "79°57′05.33″",
+   "distance": "22.687",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R9",
+   "code": "Road",
+   "reading": "80°58′40.33″",
+   "distance": "25.551",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R10",
+   "code": "Road",
+   "reading": "79°53′56.33″",
+   "distance": "91.135",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R11",
+   "code": "Road",
+   "reading": "84°08′18.33″",
+   "distance": "90.044",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R12",
+   "code": "Road",
+   "reading": "93°18′00.33″",
+   "distance": "30.395",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R13",
+   "code": "Road",
+   "reading": "97°09′35.33″",
+   "distance": "28.126",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R14",
+   "code": "Road",
+   "reading": "101°41′00″",
+   "distance": "26.57",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R15",
+   "code": "Road",
+   "reading": "109°45′33.33″",
+   "distance": "26.399",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R16",
+   "code": "Road",
+   "reading": "114°50′18.33″",
+   "distance": "26.666",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R17",
+   "code": "Road",
+   "reading": "120°18′00.33″",
+   "distance": "27.825",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R18",
+   "code": "Road",
+   "reading": "133°31′15.33″",
+   "distance": "35.715",
+   "vangle": ""
+  },
+  {
+   "station": "H",
+   "name": "R19",
+   "code": "Road",
+   "reading": "143°54′28.33″",
+   "distance": "32.529",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "C10",
+   "code": "Corner",
+   "reading": "234°18′47.67″",
+   "distance": "61.67675",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "C11",
+   "code": "Corner",
+   "reading": "231°07′28.67″",
+   "distance": "61.03988",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "C12",
+   "code": "Corner",
+   "reading": "227°22′19.67″",
+   "distance": "62.28235",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "C13",
+   "code": "Corner",
+   "reading": "227°10′56.67″",
+   "distance": "65.82082",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "C14",
+   "code": "Corner",
+   "reading": "222°19′34.67″",
+   "distance": "64.76183",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "C15",
+   "code": "Corner",
+   "reading": "221°17′16.67″",
+   "distance": "65.73483",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "M6",
+   "code": "Marker",
+   "reading": "203°27′09.67″",
+   "distance": "60.21698",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "M2",
+   "code": "Marker",
+   "reading": "183°18′41.67″",
+   "distance": "30.33659",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "M1",
+   "code": "Marker",
+   "reading": "140°22′33.67″",
+   "distance": "34.00964",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "D2",
+   "code": "Drain",
+   "reading": "164°37′17″",
+   "distance": "29.913",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "D1",
+   "code": "Drain",
+   "reading": "158°39′58″",
+   "distance": "30.37",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R27",
+   "code": "Road",
+   "reading": "215°34′47″",
+   "distance": "65.057",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R28",
+   "code": "Road",
+   "reading": "204°32′59″",
+   "distance": "69.187",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "DR1",
+   "code": "Drain",
+   "reading": "75°28′28″",
+   "distance": "28.907",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR1",
+   "code": "Tree",
+   "reading": "103°34′17″",
+   "distance": "32.036",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR2",
+   "code": "Tree",
+   "reading": "107°28′09″",
+   "distance": "27.95",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR3",
+   "code": "Tree",
+   "reading": "118°44′13″",
+   "distance": "20.044",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR4",
+   "code": "Tree",
+   "reading": "127°41′03″",
+   "distance": "16.69",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR5",
+   "code": "Tree",
+   "reading": "160°37′32″",
+   "distance": "12.112",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR6",
+   "code": "Tree",
+   "reading": "181°55′10″",
+   "distance": "12.589",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR7",
+   "code": "Tree",
+   "reading": "199°39′19″",
+   "distance": "13.707",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR8",
+   "code": "Tree",
+   "reading": "212°37′54″",
+   "distance": "16.701",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR9",
+   "code": "Tree",
+   "reading": "230°15′45″",
+   "distance": "23.615",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR10",
+   "code": "Tree",
+   "reading": "234°07′57″",
+   "distance": "27.828",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "TR11",
+   "code": "Tree",
+   "reading": "239°55′10″",
+   "distance": "36.09",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "G1",
+   "code": "Gate",
+   "reading": "234°49′04″",
+   "distance": "20.26",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "G2",
+   "code": "Gate",
+   "reading": "137°41′51″",
+   "distance": "9.064",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "G3",
+   "code": "Gate",
+   "reading": "111°53′20″",
+   "distance": "17.858",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "G4",
+   "code": "Gate",
+   "reading": "99°56′07″",
+   "distance": "35.146",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R29",
+   "code": "Road",
+   "reading": "80°36′55″",
+   "distance": "31.957",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R30",
+   "code": "Road",
+   "reading": "79°36′16″",
+   "distance": "34.399",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R31",
+   "code": "Road",
+   "reading": "80°00′35″",
+   "distance": "45.439",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R32",
+   "code": "Road",
+   "reading": "93°11′57″",
+   "distance": "34.452",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R33",
+   "code": "Road",
+   "reading": "94°23′39″",
+   "distance": "37.072",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R34",
+   "code": "Road",
+   "reading": "95°39′49″",
+   "distance": "37.956",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R35",
+   "code": "Road",
+   "reading": "98°59′14″",
+   "distance": "39.607",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R36",
+   "code": "Road",
+   "reading": "120°34′58″",
+   "distance": "55.683",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "R37",
+   "code": "Road",
+   "reading": "120°29′04″",
+   "distance": "60.621",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "P1",
+   "code": "Pole",
+   "reading": "128°30′08″",
+   "distance": "9.242",
+   "vangle": ""
+  },
+  {
+   "station": "I",
+   "name": "P2",
+   "code": "Pole",
+   "reading": "145°07′35″",
+   "distance": "7.677",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "G5",
+   "code": "Gate",
+   "reading": "122°32'05\"",
+   "distance": "24.308",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "R38",
+   "code": "Road",
+   "reading": "322°48'12\"",
+   "distance": "25.239",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "R39",
+   "code": "Road",
+   "reading": "58°21'34\"",
+   "distance": "12.392",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "R40",
+   "code": "Road",
+   "reading": "63°51'25\"",
+   "distance": "15.177",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "R41",
+   "code": "Road",
+   "reading": "86°45'47\"",
+   "distance": "22.542",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "R42",
+   "code": "Road",
+   "reading": "91°31'28\"",
+   "distance": "23.466",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "R43",
+   "code": "Road",
+   "reading": "96°44'14\"",
+   "distance": "26.178",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "TR12",
+   "code": "Tree",
+   "reading": "185°57'07″",
+   "distance": "4.26",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "TR13",
+   "code": "Tree",
+   "reading": "265°38'09\"",
+   "distance": "8.201",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "TR14",
+   "code": "Tree",
+   "reading": "283°38'20\"",
+   "distance": "16.311",
+   "vangle": ""
+  },
+  {
+   "station": "J",
+   "name": "G6",
+   "code": "Gate",
+   "reading": "289°36'30\"",
+   "distance": "10.518",
+   "vangle": ""
+  }
+ ],
+ "shapes": [
+  {
+   "name": "Example line C1-C9 (edit me)",
+   "points": "C1, C2, C3, C4, C5, C6, C7, C8, C9",
+   "closed": false,
+   "color": "#dc2626"
+  },
+  {
+   "name": "Example area C10-C15 + M6 (edit me)",
+   "points": "C10, C11, C12, C13, C14, C15, M6",
+   "closed": true,
+   "color": "#16a34a"
+  }
+ ],
+ "inverse": [
+  {
+   "from": "H",
+   "to": "I"
+  },
+  {
+   "from": "I",
+   "to": "J"
+  },
+  {
+   "from": "J",
+   "to": "H"
+  }
+ ],
+ "traverse": {
+  "start": {
+   "name": "H",
+   "e": 0,
+   "n": 0
+  },
+  "legs": [],
+  "close_mode": "loop",
+  "end": {
+   "e": "",
+   "n": ""
+  }
+ },
+ "settings": {
+  "marla_sqft": 272.25,
+  "steep_limit": 10
+ }
+}
